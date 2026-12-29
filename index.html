@@ -67,6 +67,23 @@
     <small class="developer-credit">01201846335 · 01554915554</small>
   </footer>
 
-  <script src="/app.js?v=3"></script>
+  <div class="detail-backdrop" id="detailModal" hidden>
+    <div class="detail-dialog" role="dialog" aria-modal="true" aria-labelledby="detailName">
+      <button type="button" class="detail-close" id="detailClose" aria-label="إغلاق">&#10005;</button>
+      <div class="detail-top">
+        <span class="product-category" id="detailCategory"></span>
+        <span class="price-badge detail-price" id="detailPrice"></span>
+      </div>
+      <h2 id="detailName"></h2>
+      <p class="detail-desc" id="detailDesc"></p>
+      <p class="detail-note">جميع الأصناف تُحضّر طازجة عند الطلب — الأسعار بالجنيه المصري.</p>
+      <div class="detail-actions">
+        <a class="btn-detail-wa" id="detailWa" href="https://wa.me/201201846335" target="_blank" rel="noopener noreferrer">استفسر عبر واتساب</a>
+        <a class="btn-detail-call" href="tel:+201201846335">اتصل الآن</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="/app.js?v=4"></script>
 </body>
 </html>

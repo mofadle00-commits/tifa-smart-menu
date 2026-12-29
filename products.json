@@ -1,0 +1,398 @@
+{
+  "categories": [
+    "الكل",
+    "سندوتشات اللحوم",
+    "سندوتشات الفراخ",
+    "برجر TIFA",
+    "وجبات TIFA",
+    "مشويات TIFA",
+    "إضافات TIFA",
+    "تجهيزات البيت"
+  ],
+  "products": [
+    {
+      "id": "tifa-kofta-sandwich",
+      "name": "سندوتش كفتة تيفا",
+      "category": "سندوتشات اللحوم",
+      "price": 40,
+      "image": "https://raw.githubusercontent.com/mofadle00-commits/tifa-menu/main/assets/kofta_sandwich.jpg",
+      "description": "اختيارك بين العيش اللبناني أو الفرنساوي أو البلدي، مع كفتة تيفا المميزة والخضروات."
+    },
+    {
+      "id": "hawawshi-meat-1",
+      "name": "حواوشي لحمة (سادة)",
+      "category": "سندوتشات اللحوم",
+      "price": 35,
+      "image": "https://raw.githubusercontent.com/mofadle00-commits/tifa-menu/main/assets/kofta_sandwich.jpg",
+      "description": "حواوشي لحم بتتبيلة تيفا، متاح سادة أو بإضافات متنوعة."
+    },
+    {
+      "id": "hawawshi-meat-2",
+      "name": "حواوشي لحمة (موتزاريلا أو شيدر أو تركي أو روست بيف)",
+      "category": "سندوتشات اللحوم",
+      "price": 45,
+      "image": "https://raw.githubusercontent.com/mofadle00-commits/tifa-menu/main/assets/kofta_sandwich.jpg",
+      "description": "حواوشي لحم بتتبيلة تيفا، متاح سادة أو بإضافات متنوعة."
+    },
+    {
+      "id": "hawawshi-meat-3",
+      "name": "حواوشي لحمة (ميكس نوعين جبنة)",
+      "category": "سندوتشات اللحوم",
+      "price": 55,
+      "image": "https://raw.githubusercontent.com/mofadle00-commits/tifa-menu/main/assets/kofta_sandwich.jpg",
+      "description": "حواوشي لحم بتتبيلة تيفا، متاح سادة أو بإضافات متنوعة."
+    },
+    {
+      "id": "tarb-sandwich-1",
+      "name": "سندوتش طرب (صغير)",
+      "category": "سندوتشات اللحوم",
+      "price": 50,
+      "image": "https://raw.githubusercontent.com/mofadle00-commits/tifa-menu/main/assets/kofta_sandwich.jpg",
+      "description": "طرب مشوي على الفحم، يُقدّم مع العيش والخضروات والطحينة."
+    },
+    {
+      "id": "tarb-sandwich-2",
+      "name": "سندوتش طرب (كبير)",
+      "category": "سندوتشات اللحوم",
+      "price": 100,
+      "image": "https://raw.githubusercontent.com/mofadle00-commits/tifa-menu/main/assets/kofta_sandwich.jpg",
+      "description": "طرب مشوي على الفحم، يُقدّم مع العيش والخضروات والطحينة."
+    },
+    {
+      "id": "sogoq-sandwich-1",
+      "name": "سجق على الفحم (صغير)",
+      "category": "سندوتشات اللحوم",
+      "price": 40,
+      "image": "https://raw.githubusercontent.com/mofadle00-commits/tifa-menu/main/assets/kofta_sandwich.jpg",
+      "description": "سجق بلدي مشوي على الفحم، يُقدّم مع العيش والخضروات والطحينة."
+    },
+    {
+      "id": "sogoq-sandwich-2",
+      "name": "سجق على الفحم (كبير)",
+      "category": "سندوتشات اللحوم",
+      "price": 50,
+      "image": "https://raw.githubusercontent.com/mofadle00-commits/tifa-menu/main/assets/kofta_sandwich.jpg",
+      "description": "سجق بلدي مشوي على الفحم، يُقدّم مع العيش والخضروات والطحينة."
+    },
+    {
+      "id": "strips-sandwich-1",
+      "name": "استربس (صغير)",
+      "category": "سندوتشات الفراخ",
+      "price": 50,
+      "image": "https://raw.githubusercontent.com/mofadle00-commits/tifa-menu/main/assets/chicken_strips.jpg",
+      "description": "قطع استربس دجاج مقرمشة في عيش فرنساوي أو لبناني."
+    },
+    {
+      "id": "strips-sandwich-2",
+      "name": "استربس (كبير)",
+      "category": "سندوتشات الفراخ",
+      "price": 70,
+      "image": "https://raw.githubusercontent.com/mofadle00-commits/tifa-menu/main/assets/chicken_strips.jpg",
+      "description": "قطع استربس دجاج مقرمشة في عيش فرنساوي أو لبناني."
+    },
+    {
+      "id": "pane-fries-sandwich",
+      "name": "بانيه بالبطاطس",
+      "category": "سندوتشات الفراخ",
+      "price": 80,
+      "image": "https://raw.githubusercontent.com/mofadle00-commits/tifa-menu/main/assets/chicken_strips.jpg",
+      "description": "قطعة بانيه دجاج مع بطاطس محمرة، بحجم كبير."
+    },
+    {
+      "id": "cordon-bleu",
+      "name": "كوردن بلو",
+      "category": "سندوتشات الفراخ",
+      "price": 50,
+      "image": "https://raw.githubusercontent.com/mofadle00-commits/tifa-menu/main/assets/chicken_strips.jpg",
+      "description": "كوردن بلو دجاج يُقدّم في عيش فرنساوي."
+    },
+    {
+      "id": "shish-tawook-sandwich-1",
+      "name": "شيش طاووق المميز (صغير)",
+      "category": "سندوتشات الفراخ",
+      "price": 50,
+      "image": "https://raw.githubusercontent.com/mofadle00-commits/tifa-menu/main/assets/chicken_strips.jpg",
+      "description": "شيش طاووق مشوي في عيش لبناني أو فرنساوي أو بلدي."
+    },
+    {
+      "id": "shish-tawook-sandwich-2",
+      "name": "شيش طاووق المميز (كبير)",
+      "category": "سندوتشات الفراخ",
+      "price": 100,
+      "image": "https://raw.githubusercontent.com/mofadle00-commits/tifa-menu/main/assets/chicken_strips.jpg",
+      "description": "شيش طاووق مشوي في عيش لبناني أو فرنساوي أو بلدي."
+    },
+    {
+      "id": "plain-fries-sandwich",
+      "name": "سندوتش بطاطس سادة",
+      "category": "سندوتشات الفراخ",
+      "price": 25,
+      "image": "https://raw.githubusercontent.com/mofadle00-commits/tifa-menu/main/assets/chicken_strips.jpg",
+      "description": "بطاطس محمرة في عيش لبناني أو فرنساوي."
+    },
+    {
+      "id": "beef-burger-fries",
+      "name": "روز بيف وبرجر لحم مع بطاطس",
+      "category": "برجر TIFA",
+      "price": 100,
+      "image": "https://raw.githubusercontent.com/mofadle00-commits/tifa-menu/main/assets/loaded_burger.jpg",
+      "description": "قطعة برجر لحم 300 جم مع روز بيف وبطاطس، عيش تيفا، صوصات وخضروات."
+    },
+    {
+      "id": "beef-burger-loaded",
+      "name": "برجر لحم بجميع الإضافات",
+      "category": "برجر TIFA",
+      "price": 140,
+      "image": "https://raw.githubusercontent.com/mofadle00-commits/tifa-menu/main/assets/loaded_burger.jpg",
+      "description": "خضروات وصوصات، أصابع موتزاريلا، روست بيف، وجبنة شيدر."
+    },
+    {
+      "id": "double-burger",
+      "name": "برجر دبل",
+      "category": "برجر TIFA",
+      "price": null,
+      "image": "https://raw.githubusercontent.com/mofadle00-commits/tifa-menu/main/assets/loaded_burger.jpg",
+      "description": "قطعتان برجر، وزن القطعة 300 جم، مع الخضروات والصوصات والروست بيف."
+    },
+    {
+      "id": "kenz-meal",
+      "name": "وجبة الكنز",
+      "category": "وجبات TIFA",
+      "price": null,
+      "image": "https://raw.githubusercontent.com/mofadle00-commits/tifa-menu/main/assets/mixed_grill_meal.jpg",
+      "description": "ربع فرخة، أرز بسمتي، 4 أصابع كفتة، سلطة، طحينة وعيش بلدي."
+    },
+    {
+      "id": "mix-meal",
+      "name": "وجبة الميكس",
+      "category": "وجبات TIFA",
+      "price": 220,
+      "image": "https://raw.githubusercontent.com/mofadle00-commits/tifa-menu/main/assets/mixed_grill_meal.jpg",
+      "description": "طرب، ربع فرخة شيش، سجق، كفتة وأرز بسمتي."
+    },
+    {
+      "id": "grilled-chicken-1",
+      "name": "فرخة مشوية (ربع فرخة)",
+      "category": "مشويات TIFA",
+      "price": 85,
+      "image": "https://raw.githubusercontent.com/mofadle00-commits/tifa-menu/main/assets/grilled_chicken.jpg",
+      "description": "فرخة كاملة مشوية على الفحم بتتبيلة تيفا. متاح نصف فرخة أو ربع فرخة."
+    },
+    {
+      "id": "grilled-chicken-2",
+      "name": "فرخة مشوية (نصف فرخة)",
+      "category": "مشويات TIFA",
+      "price": 180,
+      "image": "https://raw.githubusercontent.com/mofadle00-commits/tifa-menu/main/assets/grilled_chicken.jpg",
+      "description": "فرخة كاملة مشوية على الفحم بتتبيلة تيفا. متاح نصف فرخة أو ربع فرخة."
+    },
+    {
+      "id": "grilled-chicken-3",
+      "name": "فرخة مشوية (فرخة كاملة)",
+      "category": "مشويات TIFA",
+      "price": 350,
+      "image": "https://raw.githubusercontent.com/mofadle00-commits/tifa-menu/main/assets/grilled_chicken.jpg",
+      "description": "فرخة كاملة مشوية على الفحم بتتبيلة تيفا. متاح نصف فرخة أو ربع فرخة."
+    },
+    {
+      "id": "grilled-shish-chicken-1",
+      "name": "فرخة شيش مشوية (ربع فرخة)",
+      "category": "مشويات TIFA",
+      "price": 100,
+      "image": "https://raw.githubusercontent.com/mofadle00-commits/tifa-menu/main/assets/grilled_chicken.jpg",
+      "description": "شيش دجاج مشوي على الفحم. متاح نصف فرخة أو ربع فرخة."
+    },
+    {
+      "id": "grilled-shish-chicken-2",
+      "name": "فرخة شيش مشوية (نصف فرخة)",
+      "category": "مشويات TIFA",
+      "price": 200,
+      "image": "https://raw.githubusercontent.com/mofadle00-commits/tifa-menu/main/assets/grilled_chicken.jpg",
+      "description": "شيش دجاج مشوي على الفحم. متاح نصف فرخة أو ربع فرخة."
+    },
+    {
+      "id": "grilled-shish-chicken-3",
+      "name": "فرخة شيش مشوية (فرخة كاملة)",
+      "category": "مشويات TIFA",
+      "price": 400,
+      "image": "https://raw.githubusercontent.com/mofadle00-commits/tifa-menu/main/assets/grilled_chicken.jpg",
+      "description": "شيش دجاج مشوي على الفحم. متاح نصف فرخة أو ربع فرخة."
+    },
+    {
+      "id": "grilled-kofta-1",
+      "name": "كفتة تيفا مشوية (ثمن كيلو)",
+      "category": "مشويات TIFA",
+      "price": 50,
+      "image": "https://raw.githubusercontent.com/mofadle00-commits/tifa-menu/main/assets/grilled_chicken.jpg",
+      "description": "كفتة لحم بلدي مشوية على الفحم بالوزن"
+    },
+    {
+      "id": "grilled-kofta-2",
+      "name": "كفتة تيفا مشوية (ربع كيلو)",
+      "category": "مشويات TIFA",
+      "price": 100,
+      "image": "https://raw.githubusercontent.com/mofadle00-commits/tifa-menu/main/assets/grilled_chicken.jpg",
+      "description": "كفتة لحم بلدي مشوية على الفحم بالوزن"
+    },
+    {
+      "id": "grilled-kofta-3",
+      "name": "كفتة تيفا مشوية (نصف كيلو)",
+      "category": "مشويات TIFA",
+      "price": 200,
+      "image": "https://raw.githubusercontent.com/mofadle00-commits/tifa-menu/main/assets/grilled_chicken.jpg",
+      "description": "كفتة لحم بلدي مشوية على الفحم بالوزن"
+    },
+    {
+      "id": "grilled-kofta-4",
+      "name": "كفتة تيفا مشوية (كيلو)",
+      "category": "مشويات TIFA",
+      "price": 400,
+      "image": "https://raw.githubusercontent.com/mofadle00-commits/tifa-menu/main/assets/grilled_chicken.jpg",
+      "description": "كفتة لحم بلدي مشوية على الفحم بالوزن"
+    },
+    {
+      "id": "grilled-tarb-1",
+      "name": "طرب مشوي (ربع كيلو)",
+      "category": "مشويات TIFA",
+      "price": 130,
+      "image": "https://raw.githubusercontent.com/mofadle00-commits/tifa-menu/main/assets/grilled_chicken.jpg",
+      "description": "طرب بلدي مشوي على الفحم بالوزن"
+    },
+    {
+      "id": "grilled-tarb-2",
+      "name": "طرب مشوي (نصف كيلو)",
+      "category": "مشويات TIFA",
+      "price": 250,
+      "image": "https://raw.githubusercontent.com/mofadle00-commits/tifa-menu/main/assets/grilled_chicken.jpg",
+      "description": "طرب بلدي مشوي على الفحم بالوزن"
+    },
+    {
+      "id": "grilled-tarb-3",
+      "name": "طرب مشوي (كيلو)",
+      "category": "مشويات TIFA",
+      "price": 500,
+      "image": "https://raw.githubusercontent.com/mofadle00-commits/tifa-menu/main/assets/grilled_chicken.jpg",
+      "description": "طرب بلدي مشوي على الفحم بالوزن"
+    },
+    {
+      "id": "grilled-sogoq-1",
+      "name": "سجق مشوي (ربع كيلو)",
+      "category": "مشويات TIFA",
+      "price": 90,
+      "image": "https://raw.githubusercontent.com/mofadle00-commits/tifa-menu/main/assets/grilled_chicken.jpg",
+      "description": "سجق بلدي متبل مشوي على الفحم بالوزن"
+    },
+    {
+      "id": "grilled-sogoq-2",
+      "name": "سجق مشوي (نصف كيلو)",
+      "category": "مشويات TIFA",
+      "price": 175,
+      "image": "https://raw.githubusercontent.com/mofadle00-commits/tifa-menu/main/assets/grilled_chicken.jpg",
+      "description": "سجق بلدي متبل مشوي على الفحم بالوزن"
+    },
+    {
+      "id": "grilled-sogoq-3",
+      "name": "سجق مشوي (كيلو)",
+      "category": "مشويات TIFA",
+      "price": 350,
+      "image": "https://raw.githubusercontent.com/mofadle00-commits/tifa-menu/main/assets/grilled_chicken.jpg",
+      "description": "سجق بلدي متبل مشوي على الفحم بالوزن"
+    },
+    {
+      "id": "fries-packet-1",
+      "name": "باكيت بطاطس (صغير)",
+      "category": "إضافات TIFA",
+      "price": 15,
+      "image": "https://raw.githubusercontent.com/mofadle00-commits/tifa-menu/main/assets/sauces_cup.jpg",
+      "description": "بطاطس محمرة مقرمشة بأحجام مختلفة"
+    },
+    {
+      "id": "fries-packet-2",
+      "name": "باكيت بطاطس (وسط)",
+      "category": "إضافات TIFA",
+      "price": 30,
+      "image": "https://raw.githubusercontent.com/mofadle00-commits/tifa-menu/main/assets/sauces_cup.jpg",
+      "description": "بطاطس محمرة مقرمشة بأحجام مختلفة"
+    },
+    {
+      "id": "fries-packet-3",
+      "name": "باكيت بطاطس (كبير)",
+      "category": "إضافات TIFA",
+      "price": 50,
+      "image": "https://raw.githubusercontent.com/mofadle00-commits/tifa-menu/main/assets/sauces_cup.jpg",
+      "description": "بطاطس محمرة مقرمشة بأحجام مختلفة"
+    },
+    {
+      "id": "extra-tahini",
+      "name": "طحينة",
+      "category": "إضافات TIFA",
+      "price": 10,
+      "image": "https://raw.githubusercontent.com/mofadle00-commits/tifa-menu/main/assets/sauces_cup.jpg",
+      "description": "علبة طحينة تيفا المميزة"
+    },
+    {
+      "id": "extra-salad",
+      "name": "سلطة",
+      "category": "إضافات TIFA",
+      "price": 10,
+      "image": "https://raw.githubusercontent.com/mofadle00-commits/tifa-menu/main/assets/sauces_cup.jpg",
+      "description": "سلطة بلدي طازجة"
+    },
+    {
+      "id": "extra-jalapeno",
+      "name": "هالبينو",
+      "category": "إضافات TIFA",
+      "price": 10,
+      "image": "https://raw.githubusercontent.com/mofadle00-commits/tifa-menu/main/assets/sauces_cup.jpg",
+      "description": "شرائح هالبينو حارة"
+    },
+    {
+      "id": "extra-sauces",
+      "name": "صوصات وإضافات أخرى",
+      "category": "إضافات TIFA",
+      "price": 10,
+      "image": "https://raw.githubusercontent.com/mofadle00-commits/tifa-menu/main/assets/sauces_cup.jpg",
+      "description": "إضافات وصوصات متنوعة."
+    },
+    {
+      "id": "raw-burger",
+      "name": "برجر لحم متبل",
+      "category": "تجهيزات البيت",
+      "price": 250,
+      "image": "https://raw.githubusercontent.com/mofadle00-commits/tifa-menu/main/assets/raw_meat.jpg",
+      "description": "برجر لحم متبل وجاهز للتسوية، يُباع بالكيلو."
+    },
+    {
+      "id": "raw-kofta",
+      "name": "كفتة متبلة",
+      "category": "تجهيزات البيت",
+      "price": 240,
+      "image": "https://raw.githubusercontent.com/mofadle00-commits/tifa-menu/main/assets/raw_meat.jpg",
+      "description": "كفتة تيفا متبلة وجاهزة للشوي، تُباع بالوزن."
+    },
+    {
+      "id": "raw-sogoq",
+      "name": "سجق بلدي متبل",
+      "category": "تجهيزات البيت",
+      "price": 230,
+      "image": "https://raw.githubusercontent.com/mofadle00-commits/tifa-menu/main/assets/raw_meat.jpg",
+      "description": "سجق بلدي متبل وجاهز للتسوية، يُباع بالوزن."
+    },
+    {
+      "id": "raw-hawawshi",
+      "name": "خلطة حواوشي",
+      "category": "تجهيزات البيت",
+      "price": 220,
+      "image": "https://raw.githubusercontent.com/mofadle00-commits/tifa-menu/main/assets/raw_meat.jpg",
+      "description": "لحم حواوشي متبل بخلطة تيفا، جاهز للتحضير. يُباع بالوزن."
+    },
+    {
+      "id": "marinated-whole-chicken",
+      "name": "فرخة متبلة جاهزة للشوي",
+      "category": "تجهيزات البيت",
+      "price": 250,
+      "image": "https://raw.githubusercontent.com/mofadle00-commits/tifa-menu/main/assets/chicken_strips.jpg",
+      "description": "فرخة وزنها كيلو ونصف، متبلة بخلطة تيفا وجاهزة للشوي."
+    }
+  ]
+}

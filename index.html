@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#ad111b">
   <meta name="description" content="المنيو الذكي لمطعم وكافيه TIFA — قرب × جرب — طعم البلدي">
   <link rel="icon" href="https://raw.githubusercontent.com/mofadle00-commits/tifa-menu/main/assets/logo.jpg">
-  <link rel="stylesheet" href="/styles.css?v=2">
+  <link rel="stylesheet" href="/styles.css?v=3">
   <title>مطعم وكافيه TIFA | المنيو الذكي</title>
 </head>
 <body>
@@ -36,9 +36,9 @@
       <div class="hero-copy">
         <span class="eyebrow">TIFA SMART MENU</span>
         <h1>قرب × جرب — طعم البلدي</h1>
-        <p>اختار سندوتشاتك ووجباتك ومشوياتك المفضلة، وابعت طلبك مباشرة على واتساب.</p>
+        <p>تصفّح قائمة الطعام والأسعار المحدثة لمطعم وكافيه TIFA.</p>
         <a href="#menu" class="primary">تصفح المنيو &larr;</a>
-        <div class="hero-note">طازج عند الطلب · اطلب بسهولة · تواصل مباشر</div>
+        <div class="hero-note">طازج عند الطلب · أسعار محدثة · تواصل مباشر</div>
       </div>
       <div class="hero-mark">
         <img src="https://raw.githubusercontent.com/mofadle00-commits/tifa-menu/main/assets/logo.jpg" alt="شعار مطعم TIFA">
@@ -56,47 +56,7 @@
 
     <nav id="categories" class="categories" aria-label="أقسام المنيو"></nav>
     <section id="products" class="products"></section>
-
-    <div class="cart-backdrop" id="cartBackdrop"></div>
-    <aside class="cart-drawer" id="order" aria-label="سلة الطلبات" aria-hidden="true">
-      <section class="order-panel" id="cartPanel">
-        <div class="panel-title">
-          <div>
-            <span class="eyebrow">YOUR ORDER</span>
-            <h2>سلة طلباتك</h2>
-            <p class="muted">راجع طلبك وعدّل الكميات قبل الإرسال عبر واتساب.</p>
-          </div>
-          <span class="cart-badge" id="cartCountDrawer">0 صنف</span>
-          <button type="button" class="cart-close" id="cartClose" aria-label="إغلاق السلة">&#10005;</button>
-        </div>
-        <div id="cartItems" class="cart-items"><p class="muted">السلة فارغة حالياً.</p></div>
-        <div class="customer-fields">
-          <label>الاسم<input id="customerName" placeholder="اسم العميل" autocomplete="name"></label>
-          <label>العنوان بالتفصيل<input id="customerAddress" placeholder="المنطقة والشارع ورقم العقار" autocomplete="street-address"></label>
-          <label>رقم الموبايل<input id="customerPhone" type="tel" inputmode="tel" placeholder="01xxxxxxxxx" autocomplete="tel"></label>
-          <label>ملاحظات (اختياري)<textarea id="customerNotes" rows="2" placeholder="مثلاً: بدون طحينة / زيادة كاتشب"></textarea></label>
-        </div>
-        <div class="cart-footer">
-          <div>
-            <strong id="total">الإجمالي: —</strong>
-            <small>الإجمالي مبدئي ويُؤكد عند الطلب عبر واتساب.</small>
-          </div>
-          <button id="sendOrder" class="primary" disabled>إرسال الطلب عبر واتساب</button>
-        </div>
-      </section>
-    </aside>
   </main>
-
-  <button type="button" id="cartToggle" class="cart-toggle" aria-controls="order" aria-expanded="false" aria-label="فتح السلة">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 11.2a2 2 0 0 0 2 1.6h8.6a2 2 0 0 0 1.9-1.4L22 9H6"/><circle cx="10" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg>
-    <span>السلة</span>
-    <b id="cartCount">0</b>
-  </button>
-
-  <div class="cart-toast" id="cartToast" role="status" aria-live="polite">
-    <span id="cartToastText">تمت الإضافة للسلة</span>
-    <button type="button" id="openCartFromToast">فتح السلة</button>
-  </div>
 
   <footer>
     <img src="https://raw.githubusercontent.com/mofadle00-commits/tifa-menu/main/assets/logo.jpg" alt="شعار مطعم TIFA">
@@ -107,6 +67,6 @@
     <small class="developer-credit">01201846335 · 01554915554</small>
   </footer>
 
-  <script src="/app.js?v=2"></script>
+  <script src="/app.js?v=3"></script>
 </body>
 </html>

@@ -206,14 +206,14 @@
       "id": "kenz-meal",
       "name": "وجبة الكنز",
       "category": "وجبات TIFA",
-      "price": null,
+      "price": 250,
       "prices": [
         {
           "label": "وجبة",
-          "price": null
+          "price": 250
         }
       ],
-      "image": "https://raw.githubusercontent.com/mofadle00-commits/tifa-menu/main/assets/mixed_grill_meal.jpg",
+      "image": "",
       "description": "ربع فرخة، أرز بسمتي، 4 أصابع كفتة، سلطة، طحينة وعيش بلدي."
     },
     {

@@ -17,11 +17,12 @@ function renderCategories() {
 
 function productCard(p) {
   return `<article class="card">
-    <div class="product-photo">${p.image ? `<img src="${p.image}" alt="${p.name}" loading="lazy">` : ""}</div>
-    <span class="product-category">${p.category}</span>
+    <div class="card-top">
+      <span class="product-category">${p.category}</span>
+      <span class="price-badge">${p.price === null || p.price === undefined ? "عند الطلب" : money(p.price)}</span>
+    </div>
     <h3>${p.name}</h3>
     ${p.description ? `<p class="card-desc">${p.description}</p>` : `<div class="card-desc"></div>`}
-    <div class="price">${p.price === null || p.price === undefined ? "السعر عند الطلب" : money(p.price)}</div>
     <div class="card-actions">
       <button type="button" class="add" data-add="${p.id}">أضف للسلة</button>
       <button type="button" class="buy-now" data-buy="${p.id}">اطلب الآن</button>

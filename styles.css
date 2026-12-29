@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap');
+:root{--red:#ad111b;--red-dark:#870c14;--ink:#191717;--cream:#f7f4ef;--muted:#7a726d;--line:#e9e2dc}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:'Cairo',Arial,sans-serif;overflow-x:hidden}
+body.no-scroll{overflow:hidden}
+.topbar{min-height:74px;background:#141212;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px max(5vw,16px);position:sticky;top:0;z-index:20;box-shadow:0 4px 20px #0002;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none}
+.brand img{width:50px;height:50px;border-radius:50%;object-fit:cover}
+.brand b,.brand small,footer b,footer small{display:block}
+.brand b{font-size:17px}
+.brand small{font-size:9px;letter-spacing:1.5px;color:#c8c1bc}
+.contact-links{display:flex;gap:8px;flex-wrap:wrap}
+.contact-link{color:#fff;text-decoration:none;font-size:12px;font-weight:700;padding:6px 12px;border-radius:20px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.07)}
+.contact-link.whatsapp-link{background:#16794f;border-color:#16794f}
+.store-location{background:#fff;border-bottom:1px solid var(--line);padding:8px 16px;text-align:center;font-size:12px}
+.store-location a{color:var(--ink);text-decoration:none;display:inline-flex;gap:6px;align-items:center;flex-wrap:wrap;justify-content:center}
+.location-open{color:var(--red);font-weight:800}
+main{max-width:1120px;margin:auto;padding:22px 16px 90px}
+.hero{background:radial-gradient(ellipse at 75% 35%,#671a1e 0,#321517 35%,#171313 76%);color:#fff;border-radius:24px;padding:clamp(24px,5vw,56px);display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:290px;box-shadow:0 18px 40px #4b16151c}
+.hero-copy{max-width:560px}
+.eyebrow{color:#e45a60;font-size:11px;font-weight:900;letter-spacing:2px}
+.hero h1{font-size:clamp(30px,5.5vw,52px);line-height:1.25;margin:10px 0}
+.hero p{color:#e0d8d5;font-size:15px}
+.primary{display:inline-flex;align-items:center;justify-content:center;background:var(--red);color:#fff;border:0;border-radius:12px;padding:12px 22px;text-decoration:none;font:800 14px 'Cairo';cursor:pointer;transition:.2s}
+.primary:hover{background:#d52a32}
+.hero-note{margin-top:18px;color:#c5b8b4;font-size:12px}
+.hero-mark{flex:0 0 clamp(150px,22vw,230px);aspect-ratio:1;display:grid;place-items:center}
+.hero-mark img{width:100%;height:100%;border-radius:50%;object-fit:cover;display:block;filter:drop-shadow(0 16px 28px #0009)}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:14px;margin:34px 0 14px;flex-wrap:wrap}
+.section-head h2,.order-panel h2{margin:2px 0;font-size:26px}
+.section-head p{margin:3px 0;color:var(--muted);font-size:13px}
+.section-head input{max-width:280px}
+.categories{display:flex;gap:8px;overflow-x:auto;padding:4px 0 16px}
+.category{white-space:nowrap;border:1px solid #e2dcd6;background:#fff;color:#514b47;border-radius:30px;padding:8px 16px;font:700 13px 'Cairo';cursor:pointer}
+.category.active,.category:hover{background:#1b1717;color:#fff;border-color:#1b1717}
+.products{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+.card{background:#fff;border:1px solid var(--line);border-radius:17px;padding:12px;display:flex;flex-direction:column;box-shadow:0 5px 16px #23120b08;transition:.2s}
+.card:hover{transform:translateY(-2px);box-shadow:0 12px 24px #23120b12}
+.product-photo{height:150px;border-radius:12px;background:#f3f0ec;overflow:hidden;margin-bottom:10px}
+.product-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.product-category{font-size:10px;color:#8c827d;background:#f5f2ef;padding:4px 9px;border-radius:20px;align-self:flex-start}
+.card h3{font-size:16px;margin:8px 0 4px}
+.card-desc{font-size:12px;color:var(--muted);margin:0 0 8px;flex:1}
+.price{font-size:18px;font-weight:900;color:var(--red);padding:4px 0 8px}
+.card-actions{display:flex;gap:8px}
+.add,.buy-now{flex:1;border-radius:10px;padding:9px;font:800 13px 'Cairo';cursor:pointer}
+.add{border:1px solid #ead1d0;background:#fff8f7;color:var(--red)}
+.add:hover{background:var(--red);color:#fff}
+.buy-now{border:0;background:var(--red);color:#fff}
+.buy-now:hover{background:var(--red-dark)}
+.empty{grid-column:1/-1;text-align:center;padding:35px 18px;background:#fff;border:1px dashed #d8d0c9;border-radius:18px;color:#777}
+.cart-toggle{position:fixed;left:18px;bottom:18px;z-index:25;background:var(--red);color:#fff;border:0;border-radius:999px;padding:12px 18px;display:flex;align-items:center;gap:8px;font:800 14px 'Cairo';cursor:pointer;box-shadow:0 10px 26px rgba(173,17,27,.4)}
+.cart-toggle svg{width:20px;height:20px;fill:none;stroke:#fff;stroke-width:2}
+.cart-toggle b{background:#fff;color:var(--red);min-width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:12px}
+.cart-backdrop{position:fixed;inset:0;background:rgba(0,0,0,.45);opacity:0;pointer-events:none;transition:.2s;z-index:30}
+.cart-backdrop.open{opacity:1;pointer-events:auto}
+.cart-drawer{position:fixed;top:0;left:0;height:100%;width:min(460px,100%);background:#fff;z-index:35;transform:translateX(-105%);transition:.25s ease;overflow-y:auto;box-shadow:0 0 40px rgba(0,0,0,.25)}
+.cart-drawer.open{transform:translateX(0)}
+.order-panel{padding:20px}
+.panel-title{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+.cart-close{background:#f3efed;border:0;width:36px;height:36px;border-radius:50%;font-size:18px;cursor:pointer}
+.cart-badge{background:#f8eeee;color:var(--red);border-radius:20px;padding:6px 11px;font-size:12px;font-weight:800;white-space:nowrap}
+.muted{color:#8c827d;font-size:13px}
+.cart-items{border-block:1px solid #f0ebe7;padding:12px 0;margin:14px 0}
+.cart-row{display:grid;grid-template-columns:1fr auto auto auto;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid #f5f1ed}
+.cart-row:last-child{border:0}
+.qty-box{display:flex;align-items:center;gap:6px}
+.qty-box button{width:28px;height:28px;border:1px solid var(--line);background:#fff;border-radius:8px;font-weight:800;cursor:pointer}
+.remove{border:0;background:#fff0f1;color:#b42318;border-radius:8px;padding:5px 8px;font:700 11px 'Cairo';cursor:pointer}
+.customer-fields{display:grid;grid-template-columns:1fr;gap:10px}
+.customer-fields label{font-size:12px;font-weight:800;color:#504944}
+input,textarea{width:100%;padding:10px 12px;border:1px solid #e3ddd7;border-radius:10px;font:13px 'Cairo';background:#fff;margin-top:4px;outline:none}
+input:focus,textarea:focus{border-color:var(--red)}
+.cart-footer{margin-top:16px;display:flex;flex-direction:column;gap:10px}
+.cart-footer strong{font-size:17px}
+.cart-footer small{display:block;color:#8c827d;font-size:11px}
+.cart-footer button:disabled{opacity:.45;cursor:not-allowed}
+.cart-toast{position:fixed;bottom:80px;left:50%;transform:translateX(-50%) translateY(20px);background:#191717;color:#fff;padding:10px 16px;border-radius:999px;display:flex;align-items:center;gap:10px;font-size:13px;opacity:0;pointer-events:none;transition:.2s;z-index:40}
+.cart-toast.visible{opacity:1;transform:translateX(-50%) translateY(0);pointer-events:auto}
+.cart-toast button{background:var(--red);color:#fff;border:0;border-radius:999px;padding:4px 10px;font:700 12px 'Cairo';cursor:pointer}
+footer{background:#151212;color:#ddd;display:flex;justify-content:center;align-items:center;gap:12px;padding:22px;font-size:12px;flex-wrap:wrap;text-align:center}
+footer img{width:44px;height:44px;border-radius:50%;object-fit:cover}
+@media(max-width:620px){
+  .hero{flex-direction:column-reverse;text-align:center;padding:22px 16px}
+  .hero-mark{flex:0 0 130px;width:130px}
+  .products{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+  .card{padding:9px}
+  .product-photo{height:112px}
+  .section-head input{max-width:none}
+  .card-actions{flex-direction:column}
+}

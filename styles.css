@@ -81,6 +81,11 @@ input:focus,textarea:focus{border-color:var(--red)}
 footer{background:#151212;color:#ddd;display:flex;justify-content:center;align-items:center;gap:12px;padding:22px;font-size:12px;flex-wrap:wrap;text-align:center}
 footer img{width:44px;height:44px;border-radius:50%;object-fit:cover}
 .card.is-clickable{cursor:pointer}
+.variant-list{display:flex;flex-direction:column;gap:5px;margin:4px 0 6px}
+.variant-row{display:flex;align-items:center;justify-content:space-between;gap:8px;background:#faf7f3;border:1px solid #ece3dc;border-radius:9px;padding:5px 9px;font-size:12px}
+.variant-row span{color:#4a4340;font-weight:600}
+.variant-row b{color:var(--red);font-weight:900;white-space:nowrap}
+.detail-variants{margin-top:8px}
 .card-more{font-size:11px;font-weight:700;color:var(--red);margin-top:auto;padding-top:6px}
 .detail-backdrop{position:fixed;inset:0;background:rgba(0,0,0,.5);display:flex;align-items:center;justify-content:center;padding:16px;z-index:50}
 .detail-backdrop[hidden]{display:none}

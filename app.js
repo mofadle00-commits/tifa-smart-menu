@@ -12,14 +12,34 @@ function renderCategories() {
   ).join("");
 }
 
+function formatPrice(val) {
+  return val === null || val === undefined ? "عند الطلب" : money(val);
+}
+
+function getPricesList(p) {
+  if (Array.isArray(p.prices) && p.prices.length) return p.prices;
+  return [{ label: "", price: p.price ?? null }];
+}
+
 function productCard(p) {
+  const list = getPricesList(p);
+  const isMulti = list.length > 1;
+  const priceBadge = isMulti
+    ? `<span class="price-badge">من ${formatPrice(list[0].price)}</span>`
+    : `<span class="price-badge">${formatPrice(list[0].price)}</span>`;
+  const variantsHtml = isMulti
+    ? `<div class="variant-list">${list.map(v =>
+        `<div class="variant-row"><span>${v.label || "سعر"}</span><b>${formatPrice(v.price)}</b></div>`
+      ).join("")}</div>`
+    : "";
   return `<article class="card is-clickable" data-detail="${p.id}" role="button" tabindex="0">
     <div class="card-top">
       <span class="product-category">${p.category}</span>
-      <span class="price-badge">${p.price === null || p.price === undefined ? "عند الطلب" : money(p.price)}</span>
+      ${priceBadge}
     </div>
     <h3>${p.name}</h3>
     ${p.description ? `<p class="card-desc">${p.description}</p>` : ""}
+    ${variantsHtml}
     <span class="card-more">اضغط للتفاصيل &larr;</span>
   </article>`;
 }
@@ -27,10 +47,18 @@ function productCard(p) {
 function openDetail(id) {
   const p = PRODUCTS.find(x => x.id === id);
   if (!p) return;
+  const list = getPricesList(p);
+  const isMulti = list.length > 1;
   $("#detailCategory").textContent = p.category;
-  $("#detailPrice").textContent = p.price === null || p.price === undefined ? "السعر عند الطلب" : money(p.price);
+  $("#detailPrice").textContent = isMulti ? `${list.length} أحجام/خيارات` : formatPrice(list[0].price);
   $("#detailName").textContent = p.name;
-  $("#detailDesc").textContent = p.description || "لا توجد تفاصيل إضافية لهذا الصنف حالياً.";
+  const descEl = $("#detailDesc");
+  descEl.innerHTML = (p.description ? `<p style="margin:0 0 10px">${p.description}</p>` : "") +
+    (isMulti
+      ? `<div class="variant-list detail-variants">${list.map(v =>
+          `<div class="variant-row"><span>${v.label || "سعر"}</span><b>${formatPrice(v.price)}</b></div>`
+        ).join("")}</div>`
+      : (!p.description ? "لا توجد تفاصيل إضافية لهذا الصنف حالياً." : ""));
   const waMsg = `مرحباً مطعم TIFA، حابب أستفسر عن: ${p.name}`;
   $("#detailWa").href = "https://wa.me/201201846335?text=" + encodeURIComponent(waMsg);
   $("#detailModal").hidden = false;

@@ -80,6 +80,21 @@ input:focus,textarea:focus{border-color:var(--red)}
 .cart-toast button{background:var(--red);color:#fff;border:0;border-radius:999px;padding:4px 10px;font:700 12px 'Cairo';cursor:pointer}
 footer{background:#151212;color:#ddd;display:flex;justify-content:center;align-items:center;gap:12px;padding:22px;font-size:12px;flex-wrap:wrap;text-align:center}
 footer img{width:44px;height:44px;border-radius:50%;object-fit:cover}
+.card.is-clickable{cursor:pointer}
+.card-more{font-size:11px;font-weight:700;color:var(--red);margin-top:auto;padding-top:6px}
+.detail-backdrop{position:fixed;inset:0;background:rgba(0,0,0,.5);display:flex;align-items:center;justify-content:center;padding:16px;z-index:50}
+.detail-backdrop[hidden]{display:none}
+.detail-dialog{background:#fff;border-top:4px solid var(--red);border-radius:18px;padding:22px;width:100%;max-width:440px;position:relative;box-shadow:0 20px 50px rgba(0,0,0,.25)}
+.detail-close{position:absolute;top:12px;left:12px;width:34px;height:34px;border:0;border-radius:50%;background:#f3efed;font-size:16px;cursor:pointer}
+.detail-top{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px;padding-left:38px}
+.detail-price{font-size:17px}
+.detail-dialog h2{margin:4px 0 8px;font-size:21px;line-height:1.35}
+.detail-desc{margin:0 0 12px;color:#4a4340;font-size:14px;line-height:1.65}
+.detail-note{margin:0 0 16px;font-size:12px;color:var(--muted);background:#f7f4ef;padding:8px 12px;border-radius:10px}
+.detail-actions{display:flex;gap:8px}
+.btn-detail-wa,.btn-detail-call{flex:1;text-align:center;text-decoration:none;padding:10px 12px;border-radius:10px;font-weight:800;font-size:13px}
+.btn-detail-wa{background:#16794f;color:#fff}
+.btn-detail-call{background:#fff8f7;color:var(--red);border:1px solid #ead1d0}
 @media(max-width:620px){
   .hero{flex-direction:column-reverse;text-align:center;padding:22px 16px}
   .hero-mark{flex:0 0 130px;width:130px}

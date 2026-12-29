@@ -59,7 +59,7 @@ function openDetail(id) {
           `<div class="variant-row"><span>${v.label || "سعر"}</span><b>${formatPrice(v.price)}</b></div>`
         ).join("")}</div>`
       : (!p.description ? "لا توجد تفاصيل إضافية لهذا الصنف حالياً." : ""));
-  const waMsg = `مرحباً مطعم TIFA، حابب أستفسر عن: ${p.name}`;
+  const waMsg = `مرحباً مطعم TIFA، عاوز أطلب: ${p.name}`;
   $("#detailWa").href = "https://wa.me/201201846335?text=" + encodeURIComponent(waMsg);
   $("#detailModal").hidden = false;
   document.body.classList.add("no-scroll");

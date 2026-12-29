@@ -13,14 +13,33 @@ function renderCategories() {
 }
 
 function productCard(p) {
-  return `<article class="card">
+  return `<article class="card is-clickable" data-detail="${p.id}" role="button" tabindex="0">
     <div class="card-top">
       <span class="product-category">${p.category}</span>
       <span class="price-badge">${p.price === null || p.price === undefined ? "عند الطلب" : money(p.price)}</span>
     </div>
     <h3>${p.name}</h3>
     ${p.description ? `<p class="card-desc">${p.description}</p>` : ""}
+    <span class="card-more">اضغط للتفاصيل &larr;</span>
   </article>`;
+}
+
+function openDetail(id) {
+  const p = PRODUCTS.find(x => x.id === id);
+  if (!p) return;
+  $("#detailCategory").textContent = p.category;
+  $("#detailPrice").textContent = p.price === null || p.price === undefined ? "السعر عند الطلب" : money(p.price);
+  $("#detailName").textContent = p.name;
+  $("#detailDesc").textContent = p.description || "لا توجد تفاصيل إضافية لهذا الصنف حالياً.";
+  const waMsg = `مرحباً مطعم TIFA، حابب أستفسر عن: ${p.name}`;
+  $("#detailWa").href = "https://wa.me/201201846335?text=" + encodeURIComponent(waMsg);
+  $("#detailModal").hidden = false;
+  document.body.classList.add("no-scroll");
+}
+
+function closeDetail() {
+  $("#detailModal").hidden = true;
+  document.body.classList.remove("no-scroll");
 }
 
 function renderProducts() {
@@ -36,7 +55,18 @@ function renderProducts() {
 
 document.addEventListener("click", e => {
   const cat = e.target.closest("[data-cat]");
-  if (cat) { activeCategory = cat.dataset.cat; renderCategories(); renderProducts(); }
+  if (cat) { activeCategory = cat.dataset.cat; renderCategories(); renderProducts(); return; }
+  const card = e.target.closest("[data-detail]");
+  if (card) { openDetail(card.dataset.detail); return; }
+  if (e.target.closest("#detailClose") || e.target === $("#detailModal")) closeDetail();
+});
+
+document.addEventListener("keydown", e => {
+  if (e.key === "Escape" && !$("#detailModal").hidden) closeDetail();
+  if ((e.key === "Enter" || e.key === " ") && e.target.closest("[data-detail]")) {
+    e.preventDefault();
+    openDetail(e.target.closest("[data-detail]").dataset.detail);
+  }
 });
 
 $("#search").addEventListener("input", renderProducts);

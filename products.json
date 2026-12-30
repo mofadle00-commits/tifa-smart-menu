@@ -14,11 +14,11 @@
       "id": "tifa-kofta-sandwich",
       "name": "سندوتش كفتة تيفا",
       "category": "سندوتشات اللحوم",
-      "price": 40,
+      "price": 45,
       "prices": [
         {
           "label": "سندوتش",
-          "price": 40
+          "price": 45
         }
       ],
       "image": "https://raw.githubusercontent.com/mofadle00-commits/tifa-menu/main/assets/kofta_sandwich.jpg",
